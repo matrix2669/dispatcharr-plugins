@@ -717,3 +717,16 @@ Independent review cleared the central standards and source-skill ownership corr
 ## Stream Sort PostgreSQL beta — 2026-12-20
 
 The operator specified Stream Sort `0.4.0-beta.1` for the dev registry because the PostgreSQL migration is a significant change. The beta targets Dispatcharr 0.34.1, the version exercised for this migration, and points to an immutable source tag. Keep all previous version entries. The event-only probe policy is still awaiting implementation.
+
+## Mustarrd DVR Handoff 0.3.0-beta.2 — 2026-12-20
+
+The owner approved both reviewed source commits for `dev` and the immutable
+`v0.3.0-beta.2` tag for this testing channel. Use the existing DVR slug and
+`dev` detail URL, retain beta.1 and every earlier version, and preserve
+`v0.29.0` as the minimum. The two newer Dispatcharr versions are validation
+targets. The fixes require no new host API. Recheck the tag, update path
+and compatibility if the source or host contract changes.
+
+This applies ADR-002, ADR-003, ADR-005 and ADR-006. It grants no stable
+publication or live installation. The source project's production dependency
+audit remains open.

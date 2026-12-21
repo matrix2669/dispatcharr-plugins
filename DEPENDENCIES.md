@@ -157,3 +157,37 @@ entries were compared and preserved. Direct installation remains excluded.
 Reviewed official [Dispatcharr v0.34.1](https://github.com/Dispatcharr/Dispatcharr/tree/7448c4ad4e39256c3a810db12fc674ee52147617) at `7448c4ad4e39256c3a810db12fc674ee52147617`. This beta requires v0.34.1. The registry uses matching root and detail metadata, an immutable GitHub ZIP URL, and the minimum version enforced by Dispatcharr's managed install endpoint. Dispatcharr discovers the nested `stream_sorter/plugin.py` package and its adjacent `plugin.json`. A managed update retains its plugin key, and a different beta version is detected as an available update.
 
 Source dev and tag `v0.4.0-beta.1` resolve to `19399f61238b8b9d31656c8873bc2aa73e980a87`. [Source CI](https://github.com/matrix2669/DIspatcharr-Stream-Sort-Plugin/actions/runs/50726137759) passed all six test jobs. The downloaded tag ZIP matched all 67 files in the source tree and had SHA-256 `8ff8b9df9b35ccab3e3c155ad96ed8d5753ba324b1747cd5d364cbec41307ae3`. Isolated tests using official installer, manifest reader and version comparison functions passed clean installation, existing-key replacement of 0.3.7, beta detection and plugin import. This fixture checks package and update mechanics. It does not change the production plugin, database, or registry configuration.
+
+## Mustarrd DVR Handoff 0.3.0-beta.2 — 2026-12-20
+
+[Source dev](https://github.com/matrix2669/Dispatcharr-Mustarrd-DVR-Plugin/commit/6cdf5fb23a47619be0c4ed77f68a0c30100e5b3c)
+and [`v0.3.0-beta.2`](https://github.com/matrix2669/Dispatcharr-Mustarrd-DVR-Plugin/tree/v0.3.0-beta.2)
+resolve to `6cdf5fb23a47619be0c4ed77f68a0c30100e5b3c`. All four jobs passed on the
+[work branch](https://github.com/matrix2669/Dispatcharr-Mustarrd-DVR-Plugin/actions/runs/50728766494),
+[dev](https://github.com/matrix2669/Dispatcharr-Mustarrd-DVR-Plugin/actions/runs/50728909934) and
+[tag](https://github.com/matrix2669/Dispatcharr-Mustarrd-DVR-Plugin/actions/runs/50729065707).
+All 29 files in the GitHub API ZIP matched the tested archive. Its SHA-256
+was `0990e7296f003695d3701c9e51b2843175419dd49361ebd9f97a07efd8d71d82`.
+The tagged logo matched the packaged PNG.
+
+Reviewed official Dispatcharr
+[0.34.1](https://github.com/Dispatcharr/Dispatcharr/tree/7448c4ad4e39256c3a810db12fc674ee52147617)
+(`7448c4ad4e39256c3a810db12fc674ee52147617`) and
+[0.35.0](https://github.com/Dispatcharr/Dispatcharr/tree/6e9e7420ae6b6780472b11fd3d7a2a9bf1bdd832)
+(`6e9e7420ae6b6780472b11fd3d7a2a9bf1bdd832`).
+The registry root and declared detail provide the same slug, version,
+`v0.29.0` minimum, logo and immutable ZIP. A different beta on the normal
+managed track reports `update_available`. The archive contains the nested
+`mustarrd-dvr-handoff/plugin.py` and adjacent `plugin.json`.
+
+Both releases' Django views processed the candidate manifests and published
+ZIP in disposable databases. Fresh installs kept the hyphenated key. Managed
+beta.1 updates kept the existing underscore key, enabled state and settings,
+including zero handoff and padding overrides. Both paths loaded beta.2 and
+passed guide and final handoff checks. HTTP responses were replayed locally.
+
+Reloading an enabled beta.1 in the same process emitted Celery's
+`DuplicateTaskNameWarning` for `mustarrd_dvr_handoff.check`. A caller of that
+legacy name could reach the earlier callable. The plugin-owned scheduler was
+bound to beta.2's core, calls it directly, and created no legacy Beat entry.
+Live workers, recording signals and Mustarrd HTTP remain outside this check.

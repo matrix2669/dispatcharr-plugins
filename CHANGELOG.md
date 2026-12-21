@@ -1,3 +1,9 @@
+## Mustarrd DVR Handoff 0.3.0-beta.2 — 2026-12-20
+
+- Update the dev catalog to preserve movie years across Dispatcharr guide formats.
+  Numbered season-zero episodes, including specials, now use the UTC airing year.
+  The plugin keeps a recording edited during final verification.
+
 ## Stream Sort 0.4.0-beta.1 — 2026-12-20
 
 - Advertise the opt-in PostgreSQL schema 3 beta on the dev channel. This version requires Dispatcharr 0.34.1 or newer.
