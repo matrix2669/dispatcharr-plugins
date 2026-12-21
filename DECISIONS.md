@@ -713,3 +713,7 @@ The owner clarified that workspace is the primary instruction source: check for 
 Standalone instructions, decisions, branch records, changelogs and status belong in the owning repository. Workspace documentation synchronization applies only to workspace-owned work and upstream-fork sidecars. Consuming workspace standards does not create workspace ownership of project records. The withdrawn Arr Stack status draft is not part of this correction. Publication, integration, tags, deployment and branch deletion remain subject to their separate authorization and validation gates. Historical decision entries remain as provenance, superseded on these two points.
 
 Independent review cleared the central standards and source-skill ownership correction. The affected standalone project fingerprints are reconciled to that reviewed local standards candidate; this does not assert remote publication or authorize it.
+
+## Stream Sort PostgreSQL beta — 2026-12-20
+
+The operator specified Stream Sort `0.4.0-beta.1` for the dev registry because the PostgreSQL migration is a significant change. The beta targets Dispatcharr 0.34.1, the version exercised for this migration, and points to an immutable source tag. Keep all previous version entries. The event-only probe policy is still awaiting implementation.

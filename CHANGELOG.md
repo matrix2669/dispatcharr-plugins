@@ -1,3 +1,7 @@
+## Stream Sort 0.4.0-beta.1 — 2026-12-20
+
+- Advertise the opt-in PostgreSQL schema 3 beta on the dev channel. This version requires Dispatcharr 0.34.1 or newer.
+
 ## FFmpeg Smart beta.8 candidate — 2026-11-15
 
 Prepare development metadata for plugin commit `398753702b8843ca03e07b2a01a1e582a539ad88`.

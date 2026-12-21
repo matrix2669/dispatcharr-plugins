@@ -12,6 +12,7 @@ Only `main` and `dev` are authorized long-lived registry branches. Scoped change
 
 | Branch | Type | Status | Base | Target | Purpose |
 |---|---|---|---|---|---|
+| `feature/stream-sort-0.4.0-beta.1` | feature | active | `dev@c2a88b2` | `dev` | Publish the versioned PostgreSQL beta for Stream Sort. |
 | `feature/ffmpeg-smart-v0.2.2-beta.8` | feature | local preparation | `dev@70bde92` | `dev` | 2026-11-15: prepare approved beta.8; archive verification remains outstanding. |
 | `feature/ffmpeg-smart-v0.2.2-beta.7` | feature | local preparation | `dev@d4a6d2a` plus local beta.6 and Stream Sort descendants through `868e1be` | `dev` after approval | Candidate beta.7 metadata; source and plugin tag/archive verification pending. |
 | `feature/ffmpeg-smart-v0.2.2-beta.6` | feature | local preparation | `dev@d4a6d2a` | `dev` after approval | Prepare next beta metadata for actual Add audio-chain correction; source/tag/CI/publication gates pending. |

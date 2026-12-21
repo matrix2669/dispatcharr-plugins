@@ -151,3 +151,9 @@ permission repair, all eight runtime hashes and prerelease update detection.
 No compatibility target/minimum change or live database-managed update claimed.
 Registry validator and all seven tests passed; prior history and unrelated
 entries were compared and preserved. Direct installation remains excluded.
+
+## Stream Sort 0.4.0-beta.1 compatibility — 2026-12-20
+
+Reviewed official [Dispatcharr v0.34.1](https://github.com/Dispatcharr/Dispatcharr/tree/7448c4ad4e39256c3a810db12fc674ee52147617) at `7448c4ad4e39256c3a810db12fc674ee52147617`. This beta requires v0.34.1. The registry uses matching root and detail metadata, an immutable GitHub ZIP URL, and the minimum version enforced by Dispatcharr's managed install endpoint. Dispatcharr discovers the nested `stream_sorter/plugin.py` package and its adjacent `plugin.json`. A managed update retains its plugin key, and a different beta version is detected as an available update.
+
+Source dev and tag `v0.4.0-beta.1` resolve to `19399f61238b8b9d31656c8873bc2aa73e980a87`. [Source CI](https://github.com/matrix2669/DIspatcharr-Stream-Sort-Plugin/actions/runs/50726137759) passed all six test jobs. The downloaded tag ZIP matched all 67 files in the source tree and had SHA-256 `8ff8b9df9b35ccab3e3c155ad96ed8d5753ba324b1747cd5d364cbec41307ae3`. Isolated tests using official installer, manifest reader and version comparison functions passed clean installation, existing-key replacement of 0.3.7, beta detection and plugin import. This fixture checks package and update mechanics. It does not change the production plugin, database, or registry configuration.

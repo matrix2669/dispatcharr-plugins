@@ -7,17 +7,25 @@
   "repo_url": "https://github.com/matrix2669/DIspatcharr-Stream-Sort-Plugin",
   "registry_name": "matrix2669 Plugins (dev)",
   "registry_url": "https://github.com/matrix2669/dispatcharr-plugins/tree/dev",
-  "latest_version": "0.3.7",
+  "latest_version": "0.4.0-beta.1",
   "latest": {
-    "version": "0.3.7",
-    "url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.3.7",
-    "commit_sha": "c2a117f4c1e734443b53ba365ee80d5cf72c0d0d",
-    "commit_sha_short": "c2a117f",
-    "build_timestamp": "2026-11-17T21:55:18Z",
-    "min_dispatcharr_version": "v0.29.0",
-    "latest_url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.3.7"
+    "version": "0.4.0-beta.1",
+    "url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.4.0-beta.1",
+    "commit_sha": "19399f61238b8b9d31656c8873bc2aa73e980a87",
+    "commit_sha_short": "19399f6",
+    "build_timestamp": "2026-12-21T04:10:13Z",
+    "min_dispatcharr_version": "v0.34.1",
+    "latest_url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.4.0-beta.1"
   },
   "versions": [
+    {
+      "version": "0.4.0-beta.1",
+      "url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.4.0-beta.1",
+      "commit_sha": "19399f61238b8b9d31656c8873bc2aa73e980a87",
+      "commit_sha_short": "19399f6",
+      "build_timestamp": "2026-12-21T04:10:13Z",
+      "min_dispatcharr_version": "v0.34.1"
+    },
     {
       "version": "0.3.7",
       "url": "https://api.github.com/repos/matrix2669/DIspatcharr-Stream-Sort-Plugin/zipball/v0.3.7",
